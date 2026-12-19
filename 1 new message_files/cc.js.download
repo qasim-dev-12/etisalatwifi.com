@@ -1,0 +1,1 @@
+if(console){var cookiedomainwarning='Error: The domain WIFIPLANS.AE is not authorized to show the cookie banner for domain group ID ec76995b-4257-49ae-a84e-787b184aa7f7. Please add it to the domain group in the Cookiebot Manager to authorize the domain.';if(typeof console.warn === 'function'){console.warn(cookiedomainwarning)}else{console.log(cookiedomainwarning)}};
